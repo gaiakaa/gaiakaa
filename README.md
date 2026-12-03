@@ -23,23 +23,25 @@ While my full UE5 & VR games live on [Itch.io](https://gaiakaa.itch.io) (and stu
 
 ---
 
-<!-- DIVISÓRIA 1: Pode trocar este título por <img src="assets/header-stack.png" height="45" /> quando desenhar -->
+<!-- <img src="assets/header-stack.png" height="45" /> -->
 ### Tech Stack
 
-<p>
-  <img src="https://img.shields.io/badge/Unreal_Engine_5-74070D?style=for-the-badge&logo=unrealengine&logoColor=FCF7E9" alt="Unreal Engine 5" />
-  <img src="https://img.shields.io/badge/Blueprints-46462A?style=for-the-badge&logo=unrealengine&logoColor=FCF7E9" alt="Blueprints" />
-  <img src="https://img.shields.io/badge/C++-240B0C?style=for-the-badge&logo=cplusplus&logoColor=F3E3B2" alt="C++" />
-  <img src="https://img.shields.io/badge/VR_/_Meta_Quest-74070D?style=for-the-badge&logo=meta&logoColor=FCF7E9" alt="VR / Meta Quest" />
-  <img src="https://img.shields.io/badge/Java-46462A?style=for-the-badge&logo=openjdk&logoColor=FCF7E9" alt="Java" />
-  <img src="https://img.shields.io/badge/C%23-240B0C?style=for-the-badge&logo=csharp&logoColor=F3E3B2" alt="C#" />
-  <img src="https://img.shields.io/badge/Python-46462A?style=for-the-badge&logo=python&logoColor=FCF7E9" alt="Python" />
-  <img src="https://img.shields.io/badge/Processing-74070D?style=for-the-badge&logo=processingfoundation&logoColor=FCF7E9" alt="Processing" />
-</p>
+<div align="center">
+  <p>
+    <img src="https://img.shields.io/badge/Unreal_Engine_5-74070D?style=for-the-badge&logo=unrealengine&logoColor=FCF7E9" alt="Unreal Engine 5" />
+    <img src="https://img.shields.io/badge/Blueprints-46462A?style=for-the-badge&logo=unrealengine&logoColor=FCF7E9" alt="Blueprints" />
+    <img src="https://img.shields.io/badge/C++-240B0C?style=for-the-badge&logo=cplusplus&logoColor=F3E3B2" alt="C++" />
+    <img src="https://img.shields.io/badge/VR_/_Meta_Quest-74070D?style=for-the-badge&logo=meta&logoColor=FCF7E9" alt="VR / Meta Quest" />
+    <img src="https://img.shields.io/badge/Java-46462A?style=for-the-badge&logo=openjdk&logoColor=FCF7E9" alt="Java" />
+    <img src="https://img.shields.io/badge/C%23-240B0C?style=for-the-badge&logo=csharp&logoColor=F3E3B2" alt="C#" />
+    <img src="https://img.shields.io/badge/Python-46462A?style=for-the-badge&logo=python&logoColor=FCF7E9" alt="Python" />
+    <img src="https://img.shields.io/badge/Processing-74070D?style=for-the-badge&logo=processingfoundation&logoColor=FCF7E9" alt="Processing" />
+  </p>
+</div>
 
 ---
 
-<!-- DIVISÓRIA 2: Pode trocar este título por <img src="assets/header-projects.png" height="45" /> quando desenhar -->
+<!-- <img src="assets/header-projects.png" height="45" />  -->
 ### Code & Prototypes by Area
 
 | Category | Project | Stack | Description |
@@ -50,13 +52,12 @@ While my full UE5 & VR games live on [Itch.io](https://gaiakaa.itch.io) (and stu
 | **Game Dev & Graphics** | [**JogoDino**](https://github.com/gaiakaa/JogoDino) | `C#` `OpenTK` | Endless runner inspired by Chrome Dino, built from scratch using the OpenTK graphics API. |
 <!-- | **Creative Coding** | *Duck Crossing (Tic-Tac-Toe)* | `Python` | Custom themed tic-tac-toe game featuring ducks crossing a lake. *(Link repo here)* |
 | **Creative Coding** | *Processing Sketches* | `Processing` | Interactive 2D arcade/action prototypes built with Processing. *(Link repo here)* |
-<!-- DIVISÓRIA 2: Pode trocar este título por <img src="assets/header-projects.png" height="45" /> quando desenhar -->
+<!--  <img src="assets/header-projects.png" height="45" />  -->
 
 > Looking for playable builds and gameplay videos of my **game projects & prototypes** (including *Broggers*, winner at PUCPR Game Show)? Visit **[gaiakaa.itch.io](https://gaiakaa.itch.io)**.
 
 ---
 
 <div align="center">
-  <!-- ASSINATURA FINAL: Pode colocar aqui o seu selo do gatinho com estrelinhas (<img src="assets/cat-stamp.png" width="80" />) -->
-  <sub>Built with ☕, Blueprints, and starlight by <strong>gaiakaa</strong></sub>
+  <img src="assets/signature.png" alt="Built with coffee, Blueprints, and starlight by gaiakaa" width="420" />
 </div>
