@@ -1,18 +1,9 @@
 <div align="center">
-  <!-- BANNER: Suba sua imagem transparente no repo (ex: assets/banner.png) e ajuste o caminho abaixo -->
   <img src="assets/Banner.png" alt="gaiakaa - Gameplay & VR Programmer" width="100%" />
 
-
-  <a href="https://gaiakaa.itch.io">
-    <img src="https://img.shields.io/badge/Itch.io-74070D?style=for-the-badge&logo=itchdotio&logoColor=FCF7E9" alt="Itch.io" />
-  </a>
-  <a href="https://www.linkedin.com/in/giovana-mocelin-74a929375">
-    <img src="https://img.shields.io/badge/LinkedIn-46462A?style=for-the-badge&logo=linkedin&logoColor=FCF7E9" alt="LinkedIn" />
-  </a>
-  <a href="mailto:giovanamcosta@outlook.com">
-    <img src="https://img.shields.io/badge/Email-240B0C?style=for-the-badge&logo=microsoftoutlook&logoColor=F3E3B2" alt="Email" />
-  </a>
-  
+  <a href="https://gaiakaa.itch.io"><img src="assets/itchio.png" alt="Itch.io" height="50" /></a>
+  <a href="https://www.linkedin.com/in/giovana-mocelin-74a929375"><img src="assets/Linkedin.png" alt="LinkedIn" height="50" /></a>    
+  <a href="mailto:giovanamcosta@outlook.com"><img src="assets/Email.png" alt="Email" height="50" /></a>
 </div>
 
 ---
