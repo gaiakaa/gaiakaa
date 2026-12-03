@@ -1,12 +1,18 @@
 <div align="center">
   <!-- BANNER: Suba sua imagem transparente no repo (ex: assets/banner.png) e ajuste o caminho abaixo -->
-  <img src="assets/banner.png" alt="gaiakaa - Gameplay & VR Programmer" width="100%" />
+  <img src="assets/Banner.png" alt="gaiakaa - Gameplay & VR Programmer" width="100%" />
 
-  <p>
-    <a href="https://gaiakaa.itch.io"><strong>Itch.io</strong></a> •
-    <a href="https://www.linkedin.com/in/giovana-mocelin-74a929375"><strong>LinkedIn</strong></a> •
-    <a href="mailto:giovanamcosta@outlook.com"><strong>Email</strong></a>
-  </p>
+
+  <a href="https://gaiakaa.itch.io">
+    <img src="https://img.shields.io/badge/Itch.io-74070D?style=for-the-badge&logo=itchdotio&logoColor=FCF7E9" alt="Itch.io" />
+  </a>
+  <a href="https://www.linkedin.com/in/giovana-mocelin-74a929375">
+    <img src="https://img.shields.io/badge/LinkedIn-46462A?style=for-the-badge&logo=linkedin&logoColor=FCF7E9" alt="LinkedIn" />
+  </a>
+  <a href="mailto:giovanamcosta@outlook.com">
+    <img src="https://img.shields.io/badge/Email-240B0C?style=for-the-badge&logo=microsoftoutlook&logoColor=F3E3B2" alt="Email" />
+  </a>
+  
 </div>
 
 ---
@@ -42,10 +48,11 @@ While my full UE5 & VR games live on [Itch.io](https://gaiakaa.itch.io) (and stu
 | **AI & State Machines** | [**FMS-Juca**](https://github.com/gaiakaa/FMS-Juca) | `Java` | Autonomous AI agent using Finite State Machines to interact and communicate with another AI agent. |
 | **Software & Architecture** | [**wms-console**](https://github.com/gaiakaa/wms-console) | `Java` | Warehouse Management System built with clean OOP principles for inventory tracking and storage control. |
 | **Game Dev & Graphics** | [**JogoDino**](https://github.com/gaiakaa/JogoDino) | `C#` `OpenTK` | Endless runner inspired by Chrome Dino, built from scratch using the OpenTK graphics API. |
-| **Creative Coding** | *Duck Crossing (Tic-Tac-Toe)* | `Python` | Custom themed tic-tac-toe game featuring ducks crossing a lake. *(Link repo here)* |
+<!-- | **Creative Coding** | *Duck Crossing (Tic-Tac-Toe)* | `Python` | Custom themed tic-tac-toe game featuring ducks crossing a lake. *(Link repo here)* |
 | **Creative Coding** | *Processing Sketches* | `Processing` | Interactive 2D arcade/action prototypes built with Processing. *(Link repo here)* |
+<!-- DIVISÓRIA 2: Pode trocar este título por <img src="assets/header-projects.png" height="45" /> quando desenhar -->
 
-> Looking for playable builds and gameplay videos of my **Unreal Engine 5 & VR projects** (including *Broggers*, winner at PUCPR Game Show)? Visit **[gaiakaa.itch.io](https://gaiakaa.itch.io)**.
+> Looking for playable builds and gameplay videos of my **game projects & prototypes** (including *Broggers*, winner at PUCPR Game Show)? Visit **[gaiakaa.itch.io](https://gaiakaa.itch.io)**.
 
 ---
 
