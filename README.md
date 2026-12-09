@@ -37,9 +37,10 @@ While my full UE5 & VR games live on [Itch.io](https://gaiakaa.itch.io) (and stu
 
 | Category | Project | Stack | Description |
 | :--- | :--- | :--- | :--- |
+| **Game Dev & Hardware** | [**ue-serial-input-bridge**](https://github.com/gaiakaa/ue-serial-input-bridge) | `Unreal Engine 5` `Blueprints` `Arduino` | Modular Actor Component for Unreal Engine 5.5+ that buffers, parses, and routes serial packets into decoupled gameplay events. |
+| **Software & Architecture** | [**warehouse-management-system**](https://github.com/gaiakaa/warehouse-management-system) | `Java` `JavaFX` `Maven` | Desktop Warehouse Management System built with MVC architecture, custom UI, and JSON persistence. |
 | **AI & State Machines** | [**board-game-cafe-fsm**](https://github.com/gaiakaa/board-game-cafe-fsm) | `Java` | Finite State Machine driving autonomous multi-agent behaviors inside a board game café simulation. |
 | **AI & State Machines** | [**juca-fsm**](https://github.com/gaiakaa/juca-fsm) | `Java` | Autonomous AI agent managing `hunger` and `fatigue` attributes using a Finite State Machine (FSM). |
-| **Software & Architecture** | [**warehouse-management-system**](https://github.com/gaiakaa/warehouse-management-system) | `Java` `JavaFX` `Maven` | Desktop Warehouse Management System built with MVC architecture, custom UI, and JSON persistence. |
 | **Game Dev & Graphics** | [**dino-runner-opentk**](https://github.com/gaiakaa/dino-runner-opentk) | `C#` `OpenTK` `GLSL` | 3D voxel endless runner inspired by Chrome Dino, built from scratch with OpenGL 3.3 Core and custom shaders. |
 <!-- | **Creative Coding** | *Duck Crossing (Tic-Tac-Toe)* | `Python` | Custom themed tic-tac-toe game featuring ducks crossing a lake. *(Link repo here)* |
 | **Creative Coding** | *Processing Sketches* | `Processing` | Interactive 2D arcade/action prototypes built with Processing. *(Link repo here)* |
