@@ -2,7 +2,7 @@
   <img src="assets/Banner.png" alt="gaiakaa - Gameplay & VR Programmer" width="100%" />
 
   <a href="https://gaiakaa.itch.io"><img src="assets/itchio.png" alt="Itch.io" height="50" /></a>
-  <a href="https://www.linkedin.com/in/giovana-mocelin-74a929375"><img src="assets/Linkedin.png" alt="LinkedIn" height="50" /></a>    
+  <a href="https://www.linkedin.com/in/giovana-mocelin"><img src="assets/Linkedin.png" alt="LinkedIn" height="50" /></a>    
   <a href="mailto:giovanamcosta@outlook.com"><img src="assets/Email.png" alt="Email" height="50" /></a>
 </div>
 
