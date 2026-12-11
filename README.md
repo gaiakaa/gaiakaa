@@ -10,7 +10,7 @@
 
 Hi! I'm **Giovana** (`gaiakaa`), a Digital Games student at PUCPR (Brazil) focused on **gameplay programming, modular systems, and Virtual Reality (VR)** in **Unreal Engine 5**.
 
-While my full UE5 & VR games live on [Itch.io](https://gaiakaa.itch.io) (and studio/client projects remain private), this space showcases my open-source code, AI state machines, software architecture, and creative coding prototypes.
+While my full UE5 & VR games live on [Itch.io](https://gaiakaa.itch.io), this space showcases my open-source code, AI state machines, software architecture, and creative coding prototypes.
 
 ---
 
